@@ -272,7 +272,7 @@
     <h1>Privacy Policy</h1>
     <p class="dek">How Thumzup collects, uses, and protects your information when you order dessert puddings from Kitchen No.3 through our app.</p>
     <div class="meta-row">
-      <span class="meta-chip">Effective <strong>November 14, 2026</strong></span>
+      <span class="meta-chip">Effective <strong>December 12, 2026</strong></span>
       <span class="meta-chip">App <strong>Thumzup (com.thumzup.app)</strong></span>
       <span class="meta-chip">Region <strong>Amman, Jordan</strong></span>
     </div>
@@ -307,8 +307,12 @@
 
     <h3>Delivery &amp; location</h3>
     <ul>
-      <li><strong>Delivery addresses</strong> you save or enter at checkout, either typed manually or filled in using your device's GPS location (only when you tap "Use current location").</li>
+      <li><strong>Delivery addresses</strong> you save or enter at checkout, either typed manually or filled in using your device's GPS location (only when you tap "Use current location"). Customers' locations are collected only while you set a delivery address, and never in the background.</li>
     </ul>
+
+    <h3>Driver location (shop delivery drivers only)</h3>
+    <p>If you use ThumzUp as a delivery driver for the shop, the app collects your device's precise location to enable live delivery tracking, including when the app is closed or not in use. Location is collected only while you have an order on the road, and only after you agree on an in-app explanation screen and grant Android's "Allow all the time" permission (on iPhone, "Always"). A notification stays visible while sharing is on, and sharing stops automatically when you mark the order delivered.</p>
+    <p>Your location is shown to the customer of that order, so they can follow the delivery on a map with an estimated arrival time, and to the shop (its owner and staff). We store only your latest position, saved on that order; each new update replaces the previous one, so no location history is kept. The last recorded position remains on the order record after delivery. Driver location is not sold, not shared with advertisers, and not used for advertising.</p>
 
     <h3>Orders &amp; payment</h3>
     <ul>
@@ -356,7 +360,7 @@
           <tr><th>Who</th><th>What they see</th><th>Why</th></tr>
         </thead>
         <tbody>
-          <tr><td class="who">Supabase</td><td>Account data, orders, delivery addresses</td><td>Our database, authentication, and backend hosting provider</td></tr>
+          <tr><td class="who">Supabase</td><td>Account data, orders, delivery addresses, a driver's latest position during a delivery</td><td>Our database, authentication, and backend hosting provider</td></tr>
           <tr><td class="who">Expo</td><td>Push notification token</td><td>Delivers push notifications to your device</td></tr>
           <tr><td class="who">Twilio</td><td>Phone number</td><td>Sends verification codes by text message or WhatsApp</td></tr>
           <tr><td class="who">Sentry</td><td>Crash reports, device model and operating system</td><td>Helps us find and fix errors in the app</td></tr>
@@ -381,6 +385,7 @@
     <div class="section-head"><span class="section-num">05</span><h2>Your choices</h2></div>
     <ul>
       <li><strong>Location</strong> — you can decline location access; you'll just need to type your delivery address instead of using "Use current location."</li>
+      <li><strong>Driver location</strong> — drivers can choose "Not now" on the explanation screen or turn off location access any time in their phone's settings, but live delivery tracking won't work without it.</li>
       <li><strong>Notifications</strong> — you can turn off push notifications in your device settings; you'll still see order status inside the app.</li>
       <li><strong>Offers and news</strong> — off unless you turn it on, and you can turn it off any time from Account → Notifications.</li>
       <li><strong>Birthday</strong> — optional; leave it empty if you don't want a birthday gift.</li>
